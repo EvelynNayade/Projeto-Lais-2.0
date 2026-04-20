@@ -1,0 +1,50 @@
+@use '../../mixin'
+@use '../../variaveis'
+
+#parceiros
+    width: 1110px
+    justify-content: space-between
+    @include mixin.center
+    
+    h2
+        @include mixin.center
+        @include mixin.titulo-h2
+        
+    
+    .card
+        width: 1110px
+        margin: 30px 0 130px 0
+        @include mixin.center
+        border-radius: 20px
+        border: 1px solid variaveis.$cinza_cards
+        background-color: variaveis.$cinza_cards
+        
+        .siglas
+            display: flex
+            justify-content: space-between
+            margin: 0 45px 18px 45px
+            padding-top: 26px
+
+            h3
+                font-size: 25px
+                line-height: 30.48px
+                font-weight: 600
+                width: 240px
+                @include mixin.center
+                color: #000
+        
+        .nomes
+            display: flex
+            justify-content: space-between
+            margin: 0 45px
+            gap: 10px
+
+            p
+                width: 240px
+                text-align: center
+                @include mixin.txt-rodape
+                line-height: 22px
+                font-weight: 600
+                color: variaveis.$cinza_txt_btn
+
+            

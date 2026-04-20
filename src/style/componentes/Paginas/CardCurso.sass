@@ -1,0 +1,51 @@
+@use '../../mixin'
+@use '../../variaveis'
+
+#card
+    width: 1110px
+    height: 140px
+    @include mixin.center
+    gap: 50px
+    border-radius: 20px
+    background-color: variaveis.$cinza_cards
+    margin-top: 30px
+    
+    img
+        border-radius: 20px
+        height: 120px
+        width: 120px
+
+    svg
+        font-size: 19px
+        color: variaveis.$vermelho_secundario
+    
+    .info
+        width: 275px
+
+    .titulo
+        @include mixin.texto1
+        color: variaveis.$azul_escuro
+    
+    .parceiros
+        font-size: 13px
+        color: variaveis.$vermelho_secundario
+
+    .estatistica
+        display: flex
+        height: 24px
+
+        p
+            padding:0 10px
+        
+
+    .texto
+        font-size: 16.7px
+        font-weight: 400
+    
+    .verCurso
+        text-decoration: none
+        margin-right: 20px
+        @include mixin.arredondar
+        color: #fff
+        background-color: variaveis.$cinza_txt_btn
+        padding: 8px 34px

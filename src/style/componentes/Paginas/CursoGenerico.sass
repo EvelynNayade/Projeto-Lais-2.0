@@ -1,0 +1,61 @@
+@use '../../mixin'
+@use '../../variaveis'
+    
+#curso
+    padding-top: 70px
+
+    .conteudo
+        width: 1110px
+        margin: 0 auto
+        @include mixin.center
+        flex-direction: column
+        
+        h1
+            @include mixin.titulo-h1
+            @include mixin.center
+            margin: 30px 0
+        
+        .dados
+            align-items: center
+            display: flex
+            gap: 3px
+            margin: 15px 0
+
+            svg
+                font-size: 25px
+                color: variaveis.$vermelho_secundario
+
+            p
+                margin: 0 20px 0 5px  
+                @include mixin.texto1
+                font-weight: 700
+                color: variaveis.$azul_escuro
+        
+        .sobre
+            h3
+                @include mixin.titulo-h3
+                color: variaveis.$vermelho_principal
+                @include mixin.center
+                margin: 30px 0
+            p
+                font-weight: 400
+                @include mixin.texto-longo
+                text-align: justify
+                color: #000
+            
+            .negrito
+                font-weight: 700
+            
+            .recursos
+                text-align: start
+        
+        .creditos
+            @include mixin.fundoCards
+            grid-template-columns: 1fr 1fr 1fr 1fr
+            margin-bottom: 150px
+           
+
+            img
+                width: 200px
+                height: auto
+                

@@ -1,0 +1,49 @@
+@use '../../mixin'
+@use '../../variaveis'
+    
+#paginacao
+    display: flex
+    list-style: none
+    margin-bottom: 30px
+
+    .numero
+        @include mixin.texto-longo
+        color: variaveis.$cinza_txt_btn
+        width: 40px
+        height: 40px
+        background-color: variaveis.$cinza_cards
+        border: 1px solid #D9D9D9
+    :hover
+        @include mixin.hover-pag
+    
+    .Ant
+        @include mixin.texto-longo
+        color: variaveis.$cinza_txt_btn
+        
+    :hover
+        @include mixin.hover-pag
+    
+    .Prox
+        @include mixin.texto-longo
+        color: variaveis.$cinza_txt_btn
+        
+    :hover
+        @include mixin.hover-pag
+
+    .nAtivo
+        width: 40px
+        height: 40px
+        background-color: variaveis.$vermelho_principal
+        border: 1px solid variaveis.$vermelho_principal
+        border-radius: 0px
+        color: #fff
+
+    .Ant
+        @include mixin.bot-pag
+        border-radius: 10px 0px 0px 10px
+    
+    .Prox
+        @include mixin.bot-pag
+        border-radius: 0px 10px 10px 0px
+
+    

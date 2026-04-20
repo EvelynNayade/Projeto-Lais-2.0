@@ -1,0 +1,76 @@
+@use '../../mixin'
+@use '../../variaveis'
+
+#parceiros
+    padding-top: 70px
+    display: flex
+    width: 100%
+    flex-direction: column
+
+    .titulo
+        width: 1110px
+        margin: 0 auto
+
+        h1
+            @include mixin.titulo-h1
+            margin-top: 40px
+            margin-bottom: 30px
+        
+    .cabecalho
+        width: 1110px
+        margin: 0 auto  
+
+        ul
+            justify-content: start
+            margin-top: 15px
+            display: flex
+            gap: 5px
+            padding: 0
+            
+        li
+            color: variaveis.$cinza_txt_btn
+            a
+                text-decoration: none
+                color: variaveis.$cinza_txt_btn
+            :hover
+                color: variaveis.$vermelho_principal
+            
+        .ativo
+            color: variaveis.$azul_escuro
+    
+    .exibindo
+        @include mixin.exibindo
+
+    .cards
+        @include mixin.fundoCards
+
+        .Card
+            width: 350px
+            margin-bottom: 60px
+
+            .imagem
+                min-height: 200px
+                
+                img
+                    width: 350px
+                    height: 200px
+
+            hr
+                width: 347px
+                color: variaveis.$vermelho_secundario
+                border: 2px solid variaveis.$vermelho_secundario
+                margin-top: 15px 
+            
+            h3
+                margin-top: 10px
+                @include mixin.titulo-h3
+                text-align: center
+                text-justify: center
+                color: variaveis.$azul_escuro
+
+                
+    .paginas
+        margin-top: 30px
+        margin-bottom: 150px
+        @include mixin.center
+            

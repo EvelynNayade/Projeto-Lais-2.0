@@ -1,0 +1,134 @@
+@use '../../mixin'
+@use  '../../variaveis'
+
+#Cursos
+    padding-top: 70px
+    flex-direction: column
+    
+    h2
+        @include mixin.titulo-h2
+        @include mixin.center
+        margin-top: 40px
+    
+    .cabecalho
+        width: 1110px
+        margin: 0 auto  
+
+        ul
+            justify-content: start
+            margin-top: 15px
+            display: flex
+            gap: 5px
+            padding: 0
+            
+        li
+            color: variaveis.$cinza_txt_btn
+            a
+                text-decoration: none
+                color: variaveis.$cinza_txt_btn
+            :hover
+                color: variaveis.$vermelho_principal
+            
+        .ativo
+            color: variaveis.$azul_escuro
+
+    .cardMod
+        @include mixin.fundoCards
+
+        .card
+            margin-bottom: 30px
+            border: none
+            width: 350px
+            img
+                width: 350px
+                height:200px
+                border-radius: 20px
+            
+            h3
+                min-height: 95px
+                color: variaveis.$azul_escuro
+                @include mixin.titulo-h3
+                @include mixin.center
+                margin-bottom: 10px
+
+            .parceiros
+                font-size: 13px
+                line-height: 15.8px
+                color: variaveis.$vermelho_secundario
+                min-height: 40px
+                margin-bottom: 10px
+                @include mixin.center
+                justify-content: start
+
+            .estatistica
+                display: flex
+                height: 20px
+                align-items: center
+                justify-content: center
+                margin-bottom: 10px
+
+                svg 
+                    color: variaveis.$vermelho_secundario
+                    font-size: 18px
+                    margin-right: 5px
+
+                p
+                    margin: 0
+                    color: variaveis.$azul_escuro
+                    font-size: 13px
+                    line-height: 15.85px
+                    font-weight: 400
+                    margin-right: 10px
+            
+            .resumo
+                width: 350px
+                min-height: 115px
+                font-size: 15px
+                line-height: 15.85px
+                text-align: justify
+
+            
+            .link
+                .verMais
+                    text-decoration: none
+                    color: variaveis.$cinza_txt_btn
+                    display: flex
+                    justify-content: end
+
+                :hover
+                    color: variaveis.$vermelho_principal
+    
+    .filtro
+        width: 1110px
+        margin: 0 auto
+
+        ul
+            justify-content: space-between
+            margin-top:30px
+            margin-bottom: 40px
+            display: flex
+            padding: 0
+        
+            li
+                cursor: pointer
+
+                hr
+                    margin-top: 10px
+                    margin-bottom: 0
+
+            :hover
+                transition: .4s
+                color: variaveis.$vermelho_principal
+
+                
+    
+    .exibindo
+        @include mixin.exibindo
+    
+    .paginas
+        margin-top: 50px
+        margin-bottom: 150px
+        @include mixin.center
+        
+
+           

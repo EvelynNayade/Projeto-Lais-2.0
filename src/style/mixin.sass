@@ -1,0 +1,63 @@
+@use 'variaveis'
+    
+@mixin center
+    display: flex
+    justify-content: center
+    align-items: center 
+
+@mixin texto1
+    font-size: 20px
+    line-height: 24.4px
+
+@mixin arredondar
+    border: 1px solid variaveis.$cinza_txt_btn
+    border-radius: 20px
+
+@mixin txt-rodape
+    font-size: 18px
+    line-height: 35px
+    font-weight: 400
+
+@mixin titulo-h1
+    font-size: 40px
+    line-height: 48.8px
+    color: variaveis.$vermelho_principal
+    font-weight: 600
+
+@mixin titulo-h2
+    font-size: 30px
+    line-height: 36.6px
+    color: variaveis.$vermelho_principal
+    font-weight: 600
+
+@mixin titulo-h3
+    font-size: 25px
+    line-height: 30.48px
+    font-weight: 600
+
+@mixin texto-longo
+    font-size: 16px
+    line-height: 20px
+
+@mixin hover-pag
+    cursor: pointer
+    color: variaveis.$vermelho_principal
+
+@mixin bot-pag
+    width: 109px
+    height: 40px
+    border: 1px solid #D9D9D9
+
+@mixin exibindo
+    font-size: 16px
+    line-height: 19.5px
+    font-style: italic
+    font-weight: 400
+    width: 1110px
+    margin: 0 auto 30px auto
+
+@mixin fundoCards
+    width: 1110px
+    margin: 0 auto
+    display: grid
+    grid-template-columns: 1fr 1fr 1fr
