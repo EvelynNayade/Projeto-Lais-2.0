@@ -27,9 +27,12 @@ function Navbar() {
                     <Link to='/contato'>Contato</Link>
                 </li>
             </ul>
-            <input type={"search"} placeholder={"Busca por um assunto..."}></input>
-            <Link className='entrar' to ='/entrar'> Entrar </Link>
-            <Link className="cadastrar" to ='/cadastrar'> Cadastrar </Link>
+            <div className="botoes">
+                <input type={"search"} placeholder={"Busca por um assunto..."}></input>
+                <Link className='entrar' to ='/entrar'> Entrar </Link>
+                <Link className="cadastrar" to ='/cadastrar'> Cadastrar </Link>
+            </div>
+            
         </nav>
 
     )   

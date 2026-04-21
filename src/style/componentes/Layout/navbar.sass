@@ -3,21 +3,24 @@
 
 #navbar
     width: 100%
-    @include mixin.center
-    gap: 35px
     box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.1)
     background-color: #fff
     position: fixed
     z-index: 1
     margin-botton: 5px
+    @include mixin.justificado
+    gap: 2.5%
+    .logo
+        width: 8em
 
     img
-        margin-left: 30px
+        margin-left: 2.5%
+        
 
     ul
-        margin: 20px 30px
-        gap: 35px
-        @include mixin.center
+        width: 50%
+        margin: 20px 0
+        @include mixin.justificado
         padding: 0
         a
             text-decoration: none
@@ -27,26 +30,33 @@
         :hover
             color: variaveis.$vermelho_principal
 
-    input
-        width: 350px     
-        height: 40px
-        @include mixin.arredondar
-        font-size: 16px
-        font-weight: 400
-        padding: 4px 5px
-        white-space: nowrap
-    
-    .entrar
-        text-decoration: none
-        @include mixin.arredondar
-        background-color: #fff
-        color: variaveis.$cinza_txt_btn
-        padding: 8px 30px
+    .botoes
+        width: 40%
+        margin-right: 2.5%
+        @include mixin.justificado
 
-    .cadastrar
-        text-decoration: none
-        margin-right: 30px
-        @include mixin.arredondar
-        color: #fff
-        background-color: variaveis.$cinza_txt_btn
-        padding: 8px 34px
+        input
+            
+            height: 30px
+            @include mixin.arredondar
+            font-size: 16px
+            font-weight: 400
+            padding: 4px 5px
+            white-space: nowrap
+
+        
+        .entrar
+            text-decoration: none
+            @include mixin.arredondar
+
+            background-color: #fff
+            color: variaveis.$cinza_txt_btn
+            padding: 4px 15px
+
+        .cadastrar
+            text-decoration: none
+            @include mixin.arredondar
+            color: #fff
+            background-color: variaveis.$cinza_txt_btn
+            padding: 4px 15px
+
